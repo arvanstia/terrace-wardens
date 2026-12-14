@@ -1,8 +1,8 @@
 # Terrace Wardens
 
-[![make.fun bounty](https://make.fun/badge/bounty/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
-[![rank](https://make.fun/badge/rank/arvanstia/terrace-wardens.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
-[![reward](https://make.fun/badge/reward/arvanstia/terrace-wardens.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/arvanstia/terrace-wardens/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/arvanstia/terrace-wardens/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
 
 Turn-based tactics on flooded rice terraces. 4 Wardens (Spear, Archer, Monk,
 Buffalo Rider) hold 3 terraces against mud pests, swamp spitters, root brutes,
